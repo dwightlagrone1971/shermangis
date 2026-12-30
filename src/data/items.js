@@ -209,7 +209,7 @@ export const items = [
 	{ 
 		type: 'external', 
 		name: 'Planning & Zoning', 
-		url: 'https://cityofsherman.maps.arcgis.com/apps/dashboards/da82c92929e34750a26d95d5f8738cc6',
+		url: 'https://cityofsherman.maps.arcgis.com/apps/dashboards/1e9199578bc2444b80418e5093624334#',
 		src: '/images/external/planning-zoning.png'
 	},
 	{ 
